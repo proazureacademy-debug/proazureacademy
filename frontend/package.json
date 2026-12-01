@@ -25,6 +25,5 @@
     "build:learner": "npm run build --workspace @proazure/learner-portal"
     "build": "npm run build --workspace @proazure/website-standalone",
     "build:website": "npm run build --workspace @proazure/website-standalone"
-}
   }
 }
