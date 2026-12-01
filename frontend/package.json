@@ -23,5 +23,8 @@
     "build:institution": "npm run build --workspace @proazure/institution-portal",
     "build:collaborator": "npm run build --workspace @proazure/collaborator-portal",
     "build:learner": "npm run build --workspace @proazure/learner-portal"
+    "build": "npm run build --workspace @proazure/website-standalone",
+    "build:website": "npm run build --workspace @proazure/website-standalone"
+}
   }
 }
